@@ -2,7 +2,7 @@
 
 # [👬 참여 인원]()
 
-# [📒 규칙]()
+# [📒 규칙](https://github.com/AJOU-DEVELOPERS/Do-IT-Page/wiki/%EA%B7%9C%EC%B9%99)
 
 # [🔧 기술 스택]()
 
