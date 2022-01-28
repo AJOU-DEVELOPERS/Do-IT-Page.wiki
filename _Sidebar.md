@@ -4,7 +4,7 @@
 
 # [📒 규칙](https://github.com/AJOU-DEVELOPERS/Do-IT-Page/wiki/%EA%B7%9C%EC%B9%99)
 
-# [🔧 기술 스택]()
+# [🔧 기술 스택](https://github.com/AJOU-DEVELOPERS/Do-IT-Page/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
 # [🙆🏻 스크럼]()
 
