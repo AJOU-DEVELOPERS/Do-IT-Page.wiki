@@ -1,4 +1,4 @@
-# [Do-IT](https://github.com/AJOU-DEVELOPERS/Do-IT-Page/wiki/Do-IT)
+# [Do-IT]()
 
 # [👬 참여 인원](https://github.com/AJOU-DEVELOPERS/Do-IT-Page/wiki/%EC%B0%B8%EC%97%AC-%EC%9D%B8%EC%9B%90)
 
